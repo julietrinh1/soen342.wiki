@@ -5,4 +5,4 @@ Welcome to the soen342 wiki! This is the first repo created for the project
  Building a food delivery app
 
 # Team
-* Julie Trinh @julietrinh2009@hotmail.com
+* Julie Trinh julietrinh2009@hotmail.com
