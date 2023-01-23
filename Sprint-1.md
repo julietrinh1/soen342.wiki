@@ -7,7 +7,7 @@ Time: 8:00 PM  Place: ONLINE, Discord
 
 Attendees: All members minus Karyenne Vuong
 
- # Last Meeting Follow-up:
+Last Meeting Follow-up:
 
 * This is the first meeting
 
