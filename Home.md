@@ -7,3 +7,4 @@ Welcome to the soen342 wiki! This is the first repo created for the project
 # Team
 * Julie Trinh julietrinh2009@hotmail.com
 * Fatema Akther fatema_n_a@hotmail.com
+* Karyenne Vuong vuongkaryenne@gmail.com
