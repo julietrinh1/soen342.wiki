@@ -9,3 +9,4 @@ Welcome to the soen342 wiki! This is the first repo created for the project
 * Fatema Akther fatema_n_a@hotmail.com
 * Karyenne Vuong vuongkaryenne@gmail.com
 * Flora Avakian flora.avakian@yahoo.ca
+* Craig Kogan craigk00@hotmail.com
